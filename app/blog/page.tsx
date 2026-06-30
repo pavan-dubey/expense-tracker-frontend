@@ -102,7 +102,7 @@ export default function BlogPage() {
                     </div>
 
                     <Link
-                      href={`/blog/${blog.documentId}`}
+                      href={`/blog/${blog.slug}`}
                       className="inline-block bg-green-500 hover:bg-green-600 text-white text-sm font-semibold text-center px-4 py-2 rounded-lg transition-colors"
                     >
                       Read More
